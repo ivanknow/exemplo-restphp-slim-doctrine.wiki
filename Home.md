@@ -1,0 +1,1 @@
+fonte http://busypeoples.github.io/post/slim-doctrine/
